@@ -6,7 +6,7 @@
 <title>Ibtisam Alsomali Portfolio</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3e2b8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c99f5a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M32%204c2.2%2014.6%2013.4%2025.8%2028%2028-14.6%202.2-25.8%2013.4-28%2028-2.2-14.6-13.4-25.8-28-28C18.6%2029.8%2029.8%2018.6%2032%204z%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3e2b8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c99f5a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M32%204c2.2%2014.6%2013.4%2025.8%2028%2028-14.6%202.2-25.8%2013.4-28%2028-2.2-14.6-13.4-25.8-28-28C18.6%2029.8%2029.8%2018.6%2032%204z%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E">
-<meta name="description" content="Ibtisam Alsomali — consultant in governance, risk and performance management, Riyadh, Saudi Arabia. GRCP certified.">
+<meta name="description" content="Ibtisam Alsomali — management consultant in corporate performance management, customer experience and governance, risk and compliance, Riyadh, Saudi Arabia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Amiri:wght@400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
@@ -144,7 +144,10 @@ section{padding:84px 0}
 .tags span{font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--gold-soft)}
 
 /* certifications */
-.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cert.progress{border-style:dashed}
+.cert.progress .yr{font-style:normal;font-family:var(--body);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+@media (max-width:920px){.certs{grid-template-columns:1fr 1fr}}
 .cert{position:relative;padding:26px 22px 22px;border-radius:16px;border:1px solid var(--line);background:rgba(43,16,24,.55);display:flex;flex-direction:column;gap:6px}
 .cert .yr{font-family:var(--display);font-variant-numeric:lining-nums;font-size:20px;font-style:italic;color:var(--gold)}
 .cert h3{font-family:var(--body);font-weight:400;font-size:16.5px;line-height:1.4}
@@ -302,8 +305,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="hero-copy">
       <p class="eyebrow">Governance · Risk · Compliance</p>
       <h1 class="ar-name" lang="ar">ابتسام الصومالي</h1>
-      <p class="lede">Riyadh-based Saudi consultant in governance, risk and performance management.</p>
-      <p class="creds"><span>Certified GRC Professional</span><i aria-hidden="true">✦</i><span>Certified Performance Management Professional</span></p>
+      <p class="lede">Riyadh-based Saudi management consultant in performance management, customer experience and GRC.</p>
+      <p class="creds"><span>Certified GRC Professional</span><i aria-hidden="true">✦</i><span>Certified Performance Management Professional</span><i aria-hidden="true">✦</i><span>Customer Experience Professional</span></p>
       <div class="actions">
         <a class="btn gold" href="https://www.linkedin.com/in/ibtisamalsomali" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c0-3.6 2.9-6.2 6.5-6.2 1.6 0 3 .5 4.1 1.3M18 14v6M15 17h6"/></svg>Connect on LinkedIn</a>
         <a class="btn ghost" href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18M11 12.5v2h2v-2"/></svg>See my engagements</a>
@@ -334,18 +337,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="head"><span class="num">01</span><h2>About</h2></div>
     <div class="about">
       <div>
-        <p>Ibtisam Alsomali is a Consulting Associate at <strong>Maven Insights</strong> in Riyadh, with three years of experience serving leading public and private sector organizations across the Kingdom of Saudi Arabia. Her work translates organizational objectives into structured, actionable frameworks, clearly defined roles and responsibilities, and reporting that supports executive decision-making.</p>
-        <p>She has designed risk assessment frameworks, risk management frameworks and strategies, and corporate performance management and KPI frameworks. She has also supported PMO governance and conducted process assessments to identify gaps and improvement opportunities.</p>
-        <p>Ibtisam holds the <strong>Governance, Risk and Compliance Professional (GRCP)</strong> certification from OCEG and the <strong>Certified Performance Management Professional</strong> credential from The KPI Institute. She earned a Bachelor of Technology in Computer Science from King Saud University, which underpins her strength in data analysis, dashboards and automation.</p>
+        <p>Ibtisam Alsomali is a management consultant and Consulting Associate at <strong>Maven Insights</strong> in Riyadh, with three years of experience in corporate performance management (CPM), customer experience (CX), and governance, risk and compliance (GRC), and in supporting digital transformation for public and private sector organizations across Saudi Arabia.</p>
+        <p>She designs CPM and KPI frameworks linked to organizational objectives, develops risk assessment and risk management frameworks, assesses customer experience and designs ideal customer journeys, and supports PMO governance and reporting to senior leaders.</p>
+        <p>Ibtisam is certified in all three disciplines: the <strong>Governance, Risk and Compliance Professional (GRCP)</strong> from OCEG, the <strong>Certified Performance Management Professional</strong> from The KPI Institute, and the <strong>Professional Certificate in Customer Experience</strong> from The CX Academy. She is working toward the PMP and holds a Bachelor of Science in Computer Science from King Saud University.</p>
       </div>
       <div class="pillars">
         <div class="pillar">
           <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-          <h3>Governance</h3><p>Roles, responsibilities and accountability across organizational levels.</p>
+          <h3>Governance &amp; Risk</h3><p>Risk assessment and risk management frameworks, roles and accountability.</p>
         </div>
         <div class="pillar">
           <svg viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg>
-          <h3>Risk &amp; Compliance</h3><p>Risk assessment and risk management frameworks, strategies and gap analysis.</p>
+          <h3>Customer Experience</h3><p>CX assessment, gap analysis and ideal customer journey design.</p>
         </div>
         <div class="pillar">
           <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
@@ -353,7 +356,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
         <div class="pillar">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>
-          <h3>Execution</h3><p>PMO support, progress reporting and automation that keep initiatives on track.</p>
+          <h3>Digital Transformation</h3><p>PMO governance, process improvement and reporting automation that move initiatives forward.</p>
         </div>
       </div>
     </div>
@@ -367,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="card">
         <p class="when">2023</p>
         <h3>King Saud University</h3>
-        <p>Bachelor of Technology, Computer Science · Riyadh</p>
+        <p>Bachelor of Science in Computer Science · Riyadh</p>
       </div>
       <div class="card">
         <p class="when">2024</p>
@@ -377,7 +380,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="card">
         <div class="lang">
           <div><b>Arabic</b><span>Native</span></div>
-          <div><b>English</b><span>Fluent · IELTS band 7</span></div>
+          <div><b>English</b><span>Professional · IELTS Academic 7.0</span></div>
         </div>
       </div>
     </div>
@@ -393,15 +396,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div>
         <h3>Consulting Associate</h3>
         <p class="org">Maven Insights</p>
-        <p>Delivering transformation, performance and organizational design work for government and commercial clients.</p>
+        <p>Delivering performance management, customer experience, GRC and digital transformation work for public and private sector clients.</p>
         <h4 class="sub">Key responsibilities</h4>
         <ul class="star resp">
-          <li>Supported PMO governance across client engagements: tracked actions against owners and deadlines and followed up to closure</li>
-          <li>Assessed processes to identify gaps and overlaps, feeding into recommendations for stakeholders</li>
-          <li>Prepared reports and presentations for senior leadership across government and commercial engagements</li>
-          <li>Maintained accurate project documentation, trackers and reporting records to keep engagements traceable</li>
-          <li>Automated reporting workflows in Excel, reducing manual effort and errors</li>
-          <li>Supported market research, benchmarking and business development for new opportunities</li>
+          <li>Design corporate performance management and KPI frameworks linked to organizational objectives</li>
+          <li>Develop risk assessment and risk management frameworks, and define roles and accountability</li>
+          <li>Assess customer experience, analyze gaps and design ideal customer journeys</li>
+          <li>Support PMO governance by tracking actions against owners and deadlines and reporting to senior leaders</li>
+          <li>Analyze processes to find gaps and improvement opportunities, and automate reporting with Power BI and Power Automate</li>
+          <li>Build job architectures, including job descriptions, job evaluation and grading</li>
+          <li>Support business development with market research, benchmarking and solution design for new opportunities</li>
         </ul>
         <h4 class="sub">Selected engagements</h4>
         <div class="engagements">
@@ -430,7 +434,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div><p class="when">Mar – Jun 2023</p><p class="where">Dhahran, Saudi Arabia</p></div>
       <div>
         <h3>Process Automation Analyst Intern</h3>
-        <p class="org">Saudi Aramco</p>
+        <p class="org">Aramco</p>
         <p>Analyzed processes to identify inefficiencies and automation opportunities, developed standardized documentation and assessment guidelines, and used advanced Excel to streamline reporting and data handling.</p>
         <div class="tags"><span>Process analysis</span><span>Advanced Excel</span><span>Documentation</span></div>
       </div>
@@ -450,6 +454,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <div class="cert" data-cert="cx" role="button" tabindex="0" aria-label="View Customer Experience certificate"><span class="yr">2026</span><h3>Professional Certificate in Customer Experience <em class="dist">with Distinction</em></h3><span class="by">The CX Academy</span><span class="view">View certificate</span><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38" class="in"/><path class="st" d="M50 22l2.6 6.2 6.6.5-5 4.3 1.6 6.5-5.8-3.5-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z"/><text x="50" y="62">CXA</text></svg></div>
       <div class="cert" data-cert="cpm" role="button" tabindex="0" aria-label="View Performance Management certificate"><span class="yr">2024</span><h3>Certified Performance Management Professional</h3><span class="by">The KPI Institute</span><span class="view">View certificate</span><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38" class="in"/><path class="st" d="M50 22l2.6 6.2 6.6.5-5 4.3 1.6 6.5-5.8-3.5-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z"/><text x="50" y="62">KPI</text></svg></div>
+      <div class="cert progress"><span class="yr">In progress</span><h3>Project Management Professional (PMP)</h3><span class="by">PMI</span><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38" class="in"/><path class="st" d="M50 22l2.6 6.2 6.6.5-5 4.3 1.6 6.5-5.8-3.5-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z"/><text x="50" y="62">PMI</text></svg></div>
     </div>
   </div>
 </section>
@@ -458,11 +463,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="head"><span class="num">05</span><h2>Areas of expertise</h2></div>
     <div class="comps">
-      <div class="comp"><h3>Governance &amp; Organization</h3><ul><li>Roles and responsibilities</li><li>Job architecture and grading</li><li>Policy and procedure documentation</li></ul></div>
+      <div class="comp"><h3>Organizational Design</h3><ul><li>Roles and accountability</li><li>Job architecture, evaluation and grading</li><li>Policy and procedure documentation</li></ul></div>
       <div class="comp"><h3>Risk &amp; Compliance</h3><ul><li>Risk assessment frameworks</li><li>Risk management frameworks and strategies</li><li>Integrated GRC (OCEG)</li><li>Gap and readiness assessments</li></ul></div>
       <div class="comp"><h3>Performance Management</h3><ul><li>KPI framework design</li><li>Corporate performance management (CPM)</li><li>Performance measurement and reporting</li></ul></div>
       <div class="comp"><h3>Customer Experience</h3><ul><li>Current-state assessment</li><li>Customer journey design</li><li>CX program support</li></ul></div>
-      <div class="comp"><h3>PMO &amp; Transformation</h3><ul><li>Milestones and progress reporting</li><li>Initiative launch support</li><li>Stakeholder coordination</li></ul></div>
+      <div class="comp"><h3>PMO &amp; Digital Transformation</h3><ul><li>PMO and project tracking</li><li>Digital transformation support</li><li>Business analysis</li></ul></div>
       <div class="comp"><h3>Data &amp; Automation</h3><ul><li>Power BI dashboards</li><li>Power Automate workflows</li><li>Advanced Excel</li></ul></div>
     </div>
   </div>
@@ -483,8 +488,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.7.2 4.5 2.4 4.5 5"/></svg><span>Stakeholder coordination</span></div>
           <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V13M10 20V8M16 20v-5M3 21h18"/><path d="M4 9l6-4 6 5 5-4"/></svg><span>Market research &amp; benchmarking</span></div>
           <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15h12M8 11h8M10 7h4"/></svg><span>Job evaluation &amp; grading</span></div>
-          <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2 4-4"/></svg><span>Training delivery</span></div>
-          <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 9h2"/></svg><span>Executive reporting</span></div>
+          <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2 4-4"/></svg><span>Business analysis</span></div>
+          <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 9h2"/></svg><span>Digital transformation</span></div>
           <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><span>Policy &amp; procedure documentation</span></div>
           <div class="skill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h5a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h8"/></svg><span>Customer journey design</span></div>
         </div>
